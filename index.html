@@ -319,10 +319,12 @@
         <input type="password" id="password" placeholder="Password" required value="admin123" />
       </div>
 
+      <div class="form-group"><label>Company Code <input type="text" id="company-code" /></label></div>
+
       <div id="errorMessage" class="error-msg">Invalid credentials. Use admin@gmail.com / admin123</div>
 
       <button type="submit" id="loginBtn" class="btn btn-full">
-        <span>Sign in to Dashboard</span>
+        <span>Sign in Now</span>
       </button>
     </form>
   </div>
@@ -463,7 +465,7 @@
           const dash = document.getElementById('dashboardCard');
           dash.classList.remove('hidden');
           dash.classList.add('fade-in');
-          loginBtn.innerHTML = 'Sign in to Dashboard';
+          loginBtn.innerHTML = 'Sign in Now';
           loginBtn.style.opacity = '1';
         }, 400);
       } else {
